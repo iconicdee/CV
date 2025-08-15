@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+  .list > li {
+    @apply before:content-['✔'] before:mr-2 before:text-gold-500 py-2 text-[16px]
+  }
+  .main >div {
+    @apply mb-20 
+  }
+}
